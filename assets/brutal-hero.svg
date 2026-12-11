@@ -1,0 +1,96 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 340" width="100%" role="img" aria-label="Rudra Prakash Das - Data Analyst Neo-Brutalist Telemetry Header">
+  <defs>
+    <!-- Coordinate Plot Grid -->
+    <pattern id="plotGrid" width="25" height="25" patternUnits="userSpaceOnUse">
+      <path d="M 25 0 L 0 0 0 25" fill="none" stroke="#E3DED0" stroke-width="1" />
+    </pattern>
+  </defs>
+
+  <!-- Poster Canvas -->
+  <rect x="2" y="2" width="996" height="336" fill="#FFFDF5" stroke="#000000" stroke-width="4" />
+  <rect x="4" y="4" width="992" height="332" fill="url(#plotGrid)" />
+
+  <!-- Top SQL Telemetry Bar -->
+  <rect x="4" y="4" width="992" height="38" fill="#000000" />
+  <text x="22" y="28" fill="#FFE600" font-family="Consolas, 'Courier New', monospace" font-size="13.5" font-weight="700" letter-spacing="0.8">
+    SQL://SELECT * FROM analysts WHERE github = '@RUDRAPRAKASHDAS'
+  </text>
+  <rect x="756" y="11" width="222" height="24" fill="#A3FF12" />
+  <text x="867" y="27" text-anchor="middle" fill="#000000" font-family="Consolas, 'Courier New', monospace" font-size="12" font-weight="700" letter-spacing="0.8">
+    KPI_STATUS: ONLINE
+  </text>
+
+  <!-- Main Title Block -->
+  <rect x="34" y="66" width="626" height="118" fill="#000000" />
+  <rect x="26" y="58" width="626" height="118" fill="#FFFFFF" stroke="#000000" stroke-width="4" />
+  <rect x="26" y="58" width="626" height="26" fill="#FFE600" stroke="#000000" stroke-width="3" />
+  <text x="40" y="76" fill="#000000" font-family="Consolas, 'Courier New', monospace" font-size="12" font-weight="700" letter-spacing="1">
+    PROFILE_RECORD // DATA_ANALYST_PORTFOLIO
+  </text>
+  <text x="44" y="130" fill="#000000" font-family="'Arial Black', Impact, 'Helvetica Neue', sans-serif" font-size="40" font-weight="900" letter-spacing="0.8">
+    RUDRA PRAKASH DAS
+  </text>
+  <text x="46" y="160" fill="#111111" font-family="Consolas, 'Courier New', monospace" font-size="14" font-weight="700">
+    RAW_DATA ──▶ ACTIONABLE_INSIGHTS ──▶ STRATEGIC_DECISIONS
+  </text>
+
+  <!-- Right Panel: Mini Neo-Brutalist Growth & Experience Chart -->
+  <rect x="680" y="66" width="296" height="118" fill="#000000" />
+  <rect x="672" y="58" width="296" height="118" fill="#FFFFFF" stroke="#000000" stroke-width="4" />
+  <rect x="672" y="58" width="296" height="26" fill="#00E5FF" stroke="#000000" stroke-width="3" />
+  <text x="684" y="76" fill="#000000" font-family="Consolas, 'Courier New', monospace" font-size="12" font-weight="700">
+    TENURE_METRIC // 3+ YRS EXP
+  </text>
+
+  <!-- Chart Axes -->
+  <line x1="692" y1="98" x2="692" y2="158" stroke="#000000" stroke-width="2.5" />
+  <line x1="692" y1="158" x2="848" y2="158" stroke="#000000" stroke-width="2.5" />
+  <!-- Ascending Histogram Bars -->
+  <rect x="706" y="134" width="28" height="24" fill="#FFE600" stroke="#000000" stroke-width="2" />
+  <rect x="748" y="118" width="28" height="40" fill="#00E5FF" stroke="#000000" stroke-width="2" />
+  <rect x="790" y="100" width="28" height="58" fill="#A3FF12" stroke="#000000" stroke-width="2" />
+  <!-- Trendline + Nodes -->
+  <polyline points="720,126 762,110 804,92 842,92" fill="none" stroke="#000000" stroke-width="2.5" />
+  <rect x="716" y="122" width="8" height="8" fill="#FF4D00" stroke="#000000" stroke-width="1.5" />
+  <rect x="758" y="106" width="8" height="8" fill="#FF4D00" stroke="#000000" stroke-width="1.5" />
+  <rect x="800" y="88" width="8" height="8" fill="#FF4D00" stroke="#000000" stroke-width="1.5" />
+  <!-- Right Big KPI Number -->
+  <text x="862" y="132" fill="#000000" font-family="'Arial Black', Impact, sans-serif" font-size="34" font-weight="900">
+    3+
+  </text>
+  <text x="864" y="154" fill="#000000" font-family="Consolas, 'Courier New', monospace" font-size="13" font-weight="700">
+    YEARS
+  </text>
+
+  <!-- Metadata Tag Boxes -->
+  <rect x="32" y="200" width="286" height="40" fill="#000000" />
+  <rect x="26" y="194" width="286" height="40" fill="#A3FF12" stroke="#000000" stroke-width="3.5" />
+  <text x="169" y="219" text-anchor="middle" fill="#000000" font-family="Consolas, 'Courier New', monospace" font-size="14.5" font-weight="700">
+    ROLE: DATA ANALYST
+  </text>
+
+  <rect x="334" y="200" width="320" height="40" fill="#000000" />
+  <rect x="328" y="194" width="320" height="40" fill="#FFFFFF" stroke="#000000" stroke-width="3.5" />
+  <text x="488" y="219" text-anchor="middle" fill="#000000" font-family="Consolas, 'Courier New', monospace" font-size="14.5" font-weight="700">
+    ORG: DIGITIDE SOLUTION
+  </text>
+
+  <rect x="670" y="200" width="302" height="40" fill="#000000" />
+  <rect x="664" y="194" width="302" height="40" fill="#FFFFFF" stroke="#000000" stroke-width="3.5" />
+  <text x="815" y="219" text-anchor="middle" fill="#000000" font-family="Consolas, 'Courier New', monospace" font-size="14.5" font-weight="700">
+    LOC: PUNE, IN (IST)
+  </text>
+
+  <!-- Bottom SQL Query Strip -->
+  <rect x="26" y="252" width="944" height="62" fill="#000000" stroke="#000000" stroke-width="3" />
+  <text x="42" y="277" font-family="Consolas, 'Courier New', monospace" font-size="14" font-weight="700">
+    <tspan fill="#FFE600">SELECT </tspan>
+    <tspan fill="#FFFFFF">Power_BI, DAX, SQL_Server, T_SQL, Star_Schema, Medallion</tspan>
+  </text>
+  <text x="42" y="300" font-family="Consolas, 'Courier New', monospace" font-size="14" font-weight="700">
+    <tspan fill="#FFE600">FROM </tspan>
+    <tspan fill="#00E5FF">digitide_solution.analytics </tspan>
+    <tspan fill="#FFE600">WHERE </tspan>
+    <tspan fill="#A3FF12">output = 'DECISION_READY';</tspan>
+  </text>
+</svg>
