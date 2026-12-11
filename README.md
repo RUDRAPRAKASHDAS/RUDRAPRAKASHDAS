@@ -21,11 +21,12 @@
 
 ### About Me
 
-I am a **Data Analyst** with **3+ years of experience** at **Digitide Solution** (Pune, Maharashtra), focused on turning raw operational datasets into clear dashboards, structured data models, and actionable business insights.
+I am a **Data Analyst** with **3+ years of experience** currently working at **Digitide Solution** (Pune, Maharashtra), specializing in turning raw operational data into clear executive dashboards, reliable data models, and measurable business recommendations.
 
-- **BI & Reporting:** Interactive multi-page Power BI dashboards with DAX measures, KPI cards, bookmarks, and narrative insights.
-- **SQL & Data Modeling:** End-to-end pipelines in SQL Server & T-SQL using Medallion Architecture, Star Schema modeling, CTEs, and Window Functions.
-- **Business Domains:** E-Commerce, Logistics & Supply Chain, Call Center Operations, Mobile Sales, and Hospitality.
+- **End-to-End BI Delivery:** Translate stakeholder questions into KPI frameworks, Star Schema models, and multi-page Power BI reports with DAX, bookmarks, and narrative insights.
+- **SQL & Data Engineering:** Build Medallion-layered pipelines and run deep-dive revenue, retention, churn, and RFM segmentation analyses in SQL Server & T-SQL.
+- **Exploratory Analysis (EDA):** Use Python & Jupyter Notebooks for data profiling, cleaning, and validating business hypotheses before reporting.
+- **Domain Experience:** E-Commerce, Logistics & Supply Chain, Call Center Operations, Mobile Sales, and Hospitality.
 
 ---
 
@@ -47,22 +48,23 @@ I am a **Data Analyst** with **3+ years of experience** at **Digitide Solution**
 
 | Area | Tools & Techniques |
 | :--- | :--- |
-| **BI & Visualization** | <img src="https://img.shields.io/badge/Power_BI-FFE600?style=flat-square&logo=data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0iIzAwMDAwMCI%2BPHJlY3QgeD0iMyIgeT0iMTIiIHdpZHRoPSI0IiBoZWlnaHQ9IjkiIHJ4PSIxIi8%2BPHJlY3QgeD0iMTAiIHk9IjciIHdpZHRoPSI0IiBoZWlnaHQ9IjE0IiByeD0iMSIvPjxyZWN0IHg9IjE3IiB5PSIzIiB3aWR0aD0iNCIgaGVpZ2h0PSIxOCIgcng9IjEiLz48L3N2Zz4%3D" height="22" alt="Power BI" /> <img src="https://img.shields.io/badge/DAX-000000?style=flat-square" height="22" alt="DAX" /> &nbsp;`KPI Cards` · `Bookmarks` · `Narrative Insights` · `Ribbon Charts` |
-| **SQL & Warehousing** | <img src="https://img.shields.io/badge/SQL_Server-00E5FF?style=flat-square&logo=data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjMDAwMDAwIiBzdHJva2Utd2lkdGg9IjIuMiIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBzdHJva2UtbGluZWpvaW49InJvdW5kIj48ZWxsaXBzZSBjeD0iMTIiIGN5PSI1IiByeD0iOSIgcnk9IjMiLz48cGF0aCBkPSJNMjEgMTJjMCAxLjY2LTQgMy05IDNzLTktMS4zNC05LTMiLz48cGF0aCBkPSJNMyA1djE0YzAgMS42NiA0IDMgOSAzczktMS4zNCA5LTNWNSIvPjwvc3ZnPg%3D%3D" height="22" alt="SQL Server" /> <img src="https://img.shields.io/badge/T--SQL-000000?style=flat-square" height="22" alt="T-SQL" /> &nbsp;`CTEs` · `Window Functions` · `Complex Joins` |
-| **Modeling & Analysis** | <img src="https://img.shields.io/badge/Star_Schema-A3FF12?style=flat-square" height="22" alt="Star Schema" /> <img src="https://img.shields.io/badge/Medallion-FFFDF5?style=flat-square" height="22" alt="Medallion" /> &nbsp;`RFM Segmentation` · `Retention & Churn` |
+| **BI & Visualization** | <img src="https://img.shields.io/badge/Power_BI-FFE600?style=flat-square&logo=data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0iIzAwMDAwMCI%2BPHJlY3QgeD0iMyIgeT0iMTIiIHdpZHRoPSI0IiBoZWlnaHQ9IjkiIHJ4PSIxIi8%2BPHJlY3QgeD0iMTAiIHk9IjciIHdpZHRoPSI0IiBoZWlnaHQ9IjE0IiByeD0iMSIvPjxyZWN0IHg9IjE3IiB5PSIzIiB3aWR0aD0iNCIgaGVpZ2h0PSIxOCIgcng9IjEiLz48L3N2Zz4%3D" height="22" alt="Power BI" /> <img src="https://img.shields.io/badge/DAX-000000?style=flat-square" height="22" alt="DAX" /> &nbsp;`KPI Design` · `Bookmarks` · `Narrative Insights` · `Ribbon Charts` |
+| **SQL & Warehousing** | <img src="https://img.shields.io/badge/SQL_Server-00E5FF?style=flat-square&logo=data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjMDAwMDAwIiBzdHJva2Utd2lkdGg9IjIuMiIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBzdHJva2UtbGluZWpvaW49InJvdW5kIj48ZWxsaXBzZSBjeD0iMTIiIGN5PSI1IiByeD0iOSIgcnk9IjMiLz48cGF0aCBkPSJNMjEgMTJjMCAxLjY2LTQgMy05IDNzLTktMS4zNC05LTMiLz48cGF0aCBkPSJNMyA1djE0YzAgMS42NiA0IDMgOSAzczktMS4zNCA5LTNWNSIvPjwvc3ZnPg%3D%3D" height="22" alt="SQL Server" /> <img src="https://img.shields.io/badge/T--SQL-000000?style=flat-square" height="22" alt="T-SQL" /> &nbsp;`CTEs` · `Window Functions` · `Stored Queries` · `Complex Joins` |
+| **Data & EDA** | <img src="https://img.shields.io/badge/Jupyter-FFE600?style=flat-square&logo=jupyter&logoColor=000000" height="22" alt="Jupyter" /> <img src="https://img.shields.io/badge/Python-000000?style=flat-square&logo=python&logoColor=FFE600" height="22" alt="Python" /> &nbsp;`Data Cleaning` · `Exploratory Data Analysis` · `Hypothesis Checks` |
+| **Modeling & Strategy** | <img src="https://img.shields.io/badge/Star_Schema-A3FF12?style=flat-square" height="22" alt="Star Schema" /> <img src="https://img.shields.io/badge/Medallion-FFFDF5?style=flat-square" height="22" alt="Medallion" /> &nbsp;`RFM Segmentation` · `Retention & Churn` · `Cohort Analysis` |
 
 ---
 
 ### Featured Dashboards & SQL Case Studies
 
-| Project | Stack | Focus & Outcome |
+| Project | Stack | Focus & Business Impact |
 | :--- | :--- | :--- |
-| [**E-Commerce Analytics Pipeline**](https://github.com/RUDRAPRAKASHDAS/Building-an-End-to-End-E-Commerce-Analytics-Pipeline-with-SQL-Server-and-Power-BI) | `SQL Server` `T-SQL` `Power BI` `DAX` | End-to-end e-commerce pipeline using Medallion Architecture and Star Schema modeling. |
-| [**Logistics & Shipment Dashboard**](https://github.com/RUDRAPRAKASHDAS/Logistics-Shipment-Analytics-Dashboard) | `Power BI` `DAX` | Full-scale shipment analytics dashboard built from scratch using real-world logistics data. |
-| [**Call Center Monthly Dashboard**](https://github.com/RUDRAPRAKASHDAS/Call-Center-Monthly-Dashboard-Power-BI) | `Power BI` | Monthly call center monitoring dashboard turning raw logs into operational insights. |
-| [**Airbnb Performance Dashboard**](https://github.com/RUDRAPRAKASHDAS/Airbnb-Performance-Dashboard) | `Power BI` `Bookmarks` `Ribbon Chart` | 3-page report (Overview, Ratings, Review) showing Paris, New York & Sydney drive ~48% share. |
-| [**Mobile Sales Data Dashboard**](https://github.com/RUDRAPRAKASHDAS/Mobile-Sales-Data-Dashboard-in-Microsoft-Power-BI) | `Microsoft Power BI` | Sales performance report uncovering customer trends and brand-level comparisons. |
-| [**E-Commerce SQL Analysis**](https://github.com/RUDRAPRAKASHDAS/ECommerce-SQL-Analysis) | `SQL` `CTEs` `Window Functions` | 52 business questions covering sales, products, customers, retention, churn & RFM segmentation. |
+| [**E-Commerce Analytics Pipeline**](https://github.com/RUDRAPRAKASHDAS/Building-an-End-to-End-E-Commerce-Analytics-Pipeline-with-SQL-Server-and-Power-BI) | `SQL Server` `T-SQL` `Power BI` `DAX` | Built an end-to-end e-commerce pipeline using Medallion Architecture and Star Schema modeling to power executive revenue & customer KPIs. |
+| [**Logistics & Shipment Dashboard**](https://github.com/RUDRAPRAKASHDAS/Logistics-Shipment-Analytics-Dashboard) | `Power BI` `DAX` | Full-scale shipment analytics dashboard tracking delivery timelines, transit bottlenecks, and operational efficiency from raw logistics data. |
+| [**Call Center Monthly Dashboard**](https://github.com/RUDRAPRAKASHDAS/Call-Center-Monthly-Dashboard-Power-BI) | `Power BI` | Monthly operations monitor transforming call logs into actionable KPIs across volume, response speed, and service quality. |
+| [**Airbnb Performance Dashboard**](https://github.com/RUDRAPRAKASHDAS/Airbnb-Performance-Dashboard) | `Power BI` `Bookmarks` `Ribbon Chart` | 3-page interactive report (Overview, Ratings, Review) revealing Paris, New York & Sydney drive ~48% share. |
+| [**Mobile Sales Data Dashboard**](https://github.com/RUDRAPRAKASHDAS/Mobile-Sales-Data-Dashboard-in-Microsoft-Power-BI) | `Microsoft Power BI` | Sales performance report uncovering customer purchasing trends, revenue drivers, and brand-level comparisons. |
+| [**E-Commerce SQL Analysis**](https://github.com/RUDRAPRAKASHDAS/ECommerce-SQL-Analysis) | `SQL` `CTEs` `Window Functions` | Solved 52 business questions across sales, products, customers, retention, churn, and RFM segmentation. |
 
 ---
 
@@ -76,5 +78,5 @@ I am a **Data Analyst** with **3+ years of experience** at **Digitide Solution**
 <br/>
 
 <div align="center">
-  <sub>Open to data analytics discussions and BI collaborations — <a href="https://www.linkedin.com/in/rudra-prakash-das-23918220b">Connect on LinkedIn</a></sub>
+  <sub>3+ Years in Data Analytics · Digitide Solution (Pune, India) — <a href="https://www.linkedin.com/in/rudra-prakash-das-23918220b">Connect on LinkedIn</a></sub>
 </div>
